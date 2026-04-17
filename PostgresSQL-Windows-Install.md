@@ -1,6 +1,3 @@
-Follow this guide to install PostgreSQL on Windows
-
-
 # How to Download and Install PostgreSQL on Windows for Thinline Radio
 #### [Made by Michael Chambers with Scribe](https://scribehow.com/shared/How_to_Download_and_Install_PostgreSQL_on_Windows_for_Thinline_Radio__YXsrA4jrSymw6R7Y0M_pUg)
 This guide walks you through the complete process of downloading and installing the PostgreSQL database management system on a Windows machine. Follow these steps to correctly configure the installer and ensure your database environment is ready for use.
